@@ -31,3 +31,5 @@ interleaved on fixed 80k-road and max-map tests; see [BENCH.md](BENCH.md).
 - All 3 public examples byte-identical to the reference outputs.
 - 816 random small maps (zero weights, self-loops, parallel roads,
   unreachable parts) plus edge cases match an independent Bellman-Ford.
+
+Bounty: https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5
