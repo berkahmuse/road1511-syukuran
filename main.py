@@ -38,8 +38,9 @@ for _ in range(ints[0]):
     heap = []
     stack = []
     for h in hubs:
-        dist[h] = 0
-        stack.append(h)
+        if dist[h] == INF:
+            dist[h] = 0
+            stack.append(h)
     reach = 0
     total = 0
     while stack or heap:
